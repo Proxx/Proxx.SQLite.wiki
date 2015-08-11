@@ -1,0 +1,349 @@
+### .NAME     
+>    Compress-SQLite
+        
+        
+### .SYNOPSIS     
+>    Compress a Sqlite database file       
+        
+        
+### .PARAMETERS      
+```      
+```      
+
+### .INPUTS        
+>    SQLiteConnection       
+         
+### .OUTPUTS      
+>    System.String
+
+### .NOTES      
+```      
+Returns: Shrinked database with <int> MB
+    
+    Author: Proxx
+    Web:    www.Proxx.nl 
+    Date:    10-06-2015
+```      
+### .EXAMPLES      
+```      
+-------------------------- EXAMPLE 1 --------------------------
+
+PS C:\>Compress-SQLite -Connection <SQLiteConnection>
+
+
+Shrinked database with 36,65 MB
+
+
+
+
+-------------------------- EXAMPLE 2 --------------------------
+
+PS C:\><SQLiteConnection> | Compress-SQLite
+
+
+Shrinked database with 36,65 MB
+
+```      
+         
+### .RELATED LINKS        
+>     http://www.proxx.nl/Compress-SQLite
+         
+### .NAME     
+>    Connect-SQLite
+        
+        
+### .SYNOPSIS     
+>    Connect to SQLite Database file       
+        
+        
+### .PARAMETERS      
+```      
+      
+-Database <String>
+    
+    Required?                    false
+    Position?                    1
+    Default value                $(Join-path -Path $MyInvocation.PSScriptRoot -ChildPath "database.db")
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-Open [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                False
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+      
+```      
+
+### .INPUTS        
+>    None. You cannot pipe objects to Connect-SQLite       
+         
+### .OUTPUTS      
+>    \<SQLiteConnection\>
+
+### .NOTES      
+```      
+Author: Proxx
+    Web:    www.Proxx.nl 
+    Date:    10-06-2015
+```      
+### .EXAMPLES      
+```      
+-------------------------- EXAMPLE 1 --------------------------
+
+PS C:\>$conn = Connect-SQLite -Database <FilePath>
+
+
+
+
+
+
+
+-------------------------- EXAMPLE 2 --------------------------
+
+PS C:\>$conn = Connect-SQLite -Database <FilePath> -Open
+
+
+PS C:\> $conn
+
+PoolCount         : 0
+ConnectionString  : Data Source = D:\database.db
+DataSource        : database
+Database          : main
+DefaultTimeout    : 30
+ParseViaFramework : False
+Flags             : Default
+DefaultDbType     : 
+DefaultTypeName   : 
+OwnHandle         : True
+ServerVersion     : 3.8.6
+LastInsertRowId   : 0
+Changes           : 0
+AutoCommit        : True
+MemoryUsed        : 69631
+MemoryHighwater   : 69673
+State             : Open
+ConnectionTimeout : 15
+Site              : 
+Container         :
+
+
+
+
+-------------------------- EXAMPLE 3 --------------------------
+
+PS C:\>$conn = Connect-SQLite -Open
+
+
+When run in Script the database file is located in $PSscriptRoot with the name: database.db
+But if you run this from Console the database file is located in $pwd location
+
+
+
+
+-------------------------- EXAMPLE 4 --------------------------
+
+PS C:\>$conn = Connect-SQLite -Database :MEMORY:
+
+
+(creates a SQLite database in memory)
+
+```      
+         
+### .RELATED LINKS        
+>     http://www.proxx.nl/Wiki/Connect-SQLite
+         
+### .NAME     
+>    Convert-SQLiteType
+        
+        
+### .SYNOPSIS     
+>    Convert-SQLiteType [[-Type] \<string\>]       
+        
+        
+### .PARAMETERS      
+```      
+      
+-Type <string>
+    
+    Required?                    false
+    Position?                    0
+    Accept pipeline input?       false
+    Parameter set name           (All)
+    Aliases                      None
+    Dynamic?                     false
+      
+```      
+
+### .INPUTS        
+>    None
+       
+         
+### .OUTPUTS      
+>    System.Object
+
+         
+### .RELATED LINKS        
+>     
+         
+### .NAME     
+>    Disconnect-SQLite
+        
+        
+### .SYNOPSIS     
+>    Disconnects from database file       
+        
+        
+### .PARAMETERS      
+```      
+      
+-Connection <SQLiteConnection>
+    
+    Required?                    true
+    Position?                    1
+    Default value                
+    Accept pipeline input?       true (ByValue)
+    Accept wildcard characters?  false
+    
+
+-Dispose [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                False
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+      
+```      
+
+### .INPUTS        
+>    \<SQLiteConnection\>       
+         
+### .OUTPUTS      
+>    None.
+
+### .NOTES      
+```      
+Author: Proxx
+    Web:    www.Proxx.nl 
+    Date:    10-06-2015
+```      
+### .EXAMPLES      
+```      
+-------------------------- EXAMPLE 1 --------------------------
+
+PS C:\>Disconnect-SQLite <System.Data.SQLite.SQLiteConnection>
+
+
+
+
+
+
+
+-------------------------- EXAMPLE 2 --------------------------
+
+PS C:\>Disconnect-SQLite -Connection <System.Data.SQLite.SQLiteConnection> -Dispose
+
+
+Close the connection and disposes the object.
+
+
+
+
+-------------------------- EXAMPLE 3 --------------------------
+
+PS C:\><SQLiteConnection> | Disconnect-SQLite
+
+```      
+         
+### .RELATED LINKS        
+>     http://www.proxx.nl/Wiki/Disconnect-SQLite
+         
+### .NAME     
+>    Invoke-SQLiteFill
+        
+        
+### .SYNOPSIS     
+>    Bulk insert \<DataTable\> to SQLite Table.
+WARNING: this will overwrite all Rows in table       
+        
+        
+### .PARAMETERS      
+```      
+      
+-Connection <SQLiteConnection>
+    
+    Required?                    true
+    Position?                    1
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-InputObject <DataTable>
+    
+    Required?                    true
+    Position?                    2
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-Name <String>
+    
+    Required?                    true
+    Position?                    3
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-Whatif [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                False
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+      
+```      
+
+### .INPUTS        
+>    None. You cannot pipe objects to Invoke-SQLiteFill.       
+         
+### .OUTPUTS      
+>    Count of rows inserted to SQLite Table
+
+### .NOTES      
+```      
+Author: Proxx
+    Web:    www.Proxx.nl 
+    Date:    10-06-2015
+```      
+### .EXAMPLES      
+```      
+-------------------------- EXAMPLE 1 --------------------------
+
+PS C:\>Invoke-SQLiteFill -conn <SQLiteConnection> -InputObject <DataTable> -Name <String>
+
+
+Fills Table in SQLite (WARNING: this will overwrite all Rows in table)
+
+
+
+
+-------------------------- EXAMPLE 2 --------------------------
+
+PS C:\>Invoke-SQLiteFill -conn <SQLiteConnection> -InputObject <DataTable> -Name <String> -WhatIf
+
+
+Creates SQLite transaction inserts rows and then rollsback the transaction
+
+```      
+         
+### .RELATED LINKS        
+>     http://www.proxx.nl/Wiki/Invoke-SQLiteFill
+         

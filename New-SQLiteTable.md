@@ -11,6 +11,7 @@
       
 -AllText [<SwitchParameter>]
     Sets Column types to TEXT instead of original type (ADO.net truncates decimals this is a way to prevent this)
+          in most cases SQLite is smart enough to process TEXT field with numeric values as such ( 1(TEXT) + 1(TEXT)  = 2 and not "11")
     
     Required?                    false
     Position?                    named
@@ -76,10 +77,9 @@
 ```      
 
 ### .INPUTS        
->    \<Objects\> or \<DataTable\>       
+>    System.Object or System.Data.DataTable       
          
 ### .OUTPUTS      
->    \<none\>
 
 ### .NOTES      
 ```      

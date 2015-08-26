@@ -3,7 +3,7 @@
         
         
 ### .SYNOPSIS     
->    Creates a \<SQLiteTable\> from an object       
+>    Imports data to SQLite table       
         
         
 ### .PARAMETERS      
@@ -54,30 +54,28 @@
     Accept wildcard characters?  false
     
 
--Whatif [<SwitchParameter>]
+-WhatIf [<SwitchParameter>]
     
     Required?                    false
     Position?                    named
-    Default value                False
+    Default value                
     Accept pipeline input?       false
     Accept wildcard characters?  false
     
 
--Force [<SwitchParameter>]
+-Confirm [<SwitchParameter>]
     
     Required?                    false
     Position?                    named
-    Default value                False
+    Default value                
     Accept pipeline input?       false
     Accept wildcard characters?  false
       
 ```      
 
 ### .INPUTS        
->    \<Object[]\> or \<DataTable\>       
          
 ### .OUTPUTS      
->    Success and Error count
 
 ### .NOTES      
 ```      
@@ -89,7 +87,7 @@ Author: Proxx
 ```      
 -------------------------- EXAMPLE 1 --------------------------
 
-PS C:\><Object> | Out-SQLiteTable [-Connection] <SQLiteConnection> [[-Name] <String>]
+PS C:\>$Object | Out-SQLiteTable -Connection $Conn -Name TableName
 
 
 Inserts Object to table from Pipeline
@@ -99,7 +97,7 @@ Inserts Object to table from Pipeline
 
 -------------------------- EXAMPLE 2 --------------------------
 
-PS C:\>Out-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [[-Update] <Column>]
+PS C:\>Out-SQLiteTable -conn $conn -InputObject $DataTable -Name TableName -Update ColumnName
 
 
 Inserts or ignores records then updates row where -Update <Column> = Row.Value
@@ -109,20 +107,10 @@ Inserts or ignores records then updates row where -Update <Column> = Row.Value
 
 -------------------------- EXAMPLE 3 --------------------------
 
-PS C:\>Out-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [-Replace]
+PS C:\>Out-SQLiteTable -conn $conn -InputObject $DataTable -Name TableName
 
 
 Inserts records or replaces row.
-
-
-
-
--------------------------- EXAMPLE 4 --------------------------
-
-PS C:\>Import-SQLiteTable [-conn] <SQLiteConnection> [-InputObject] <DataTable> [[-Name] <String>] [-WhatIf]
-
-
-Shows import query, runs the import but rollsback the changes so no changes are made to database. (debug)
 
 ```      
          

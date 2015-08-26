@@ -9,11 +9,20 @@
 ### .PARAMETERS      
 ```      
       
--Database <String>
+-Path <String>
     
     Required?                    false
-    Position?                    1
-    Default value                $(Join-path -Path $MyInvocation.PSScriptRoot -ChildPath "database.db")
+    Position?                    named
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-Memory [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                False
     Accept pipeline input?       false
     Accept wildcard characters?  false
     
@@ -29,10 +38,9 @@
 ```      
 
 ### .INPUTS        
->    None. You cannot pipe objects to Connect-SQLite       
          
 ### .OUTPUTS      
->    \<SQLiteConnection\>
+>    System.Data.SQLite.SQLiteConnection
 
 ### .NOTES      
 ```      
@@ -96,10 +104,10 @@ But if you run this from Console the database file is located in $pwd location
 
 -------------------------- EXAMPLE 4 --------------------------
 
-PS C:\>$conn = Connect-SQLite -Database :MEMORY:
+PS C:\>$conn = Connect-SQLite -Memory
 
 
-(creates a SQLite database in memory)
+creates a SQLite database in memory
 
 ```      
          

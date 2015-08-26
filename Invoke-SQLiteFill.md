@@ -37,18 +37,27 @@ WARNING: this will overwrite all Rows in table
     Accept wildcard characters?  false
     
 
--Whatif [<SwitchParameter>]
+-WhatIf [<SwitchParameter>]
     
     Required?                    false
     Position?                    named
-    Default value                False
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-Confirm [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                
     Accept pipeline input?       false
     Accept wildcard characters?  false
       
 ```      
 
 ### .INPUTS        
->    None. You cannot pipe objects to Invoke-SQLiteFill.       
+>    System.Data.DataTable       
          
 ### .OUTPUTS      
 >    Count of rows inserted to SQLite Table

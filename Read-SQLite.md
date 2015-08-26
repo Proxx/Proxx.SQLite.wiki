@@ -12,7 +12,7 @@
 -Connection <SQLiteConnection>
     
     Required?                    true
-    Position?                    1
+    Position?                    named
     Default value                
     Accept pipeline input?       false
     Accept wildcard characters?  false
@@ -21,18 +21,28 @@
 -Query <String>
     
     Required?                    true
-    Position?                    2
+    Position?                    named
     Default value                
+    Accept pipeline input?       true (ByValue)
+    Accept wildcard characters?  false
+    
+
+-ReturnObject [<SwitchParameter>]
+    Outputs records line by line this way its more pipeline aware but with a decrease in speed
+    
+    Required?                    true
+    Position?                    named
+    Default value                False
     Accept pipeline input?       true (ByValue)
     Accept wildcard characters?  false
       
 ```      
 
 ### .INPUTS        
->    \<String\>       
+>    System.String       
          
 ### .OUTPUTS      
->    \<DataTable\>
+>    DataTable
 
 ### .NOTES      
 ```      

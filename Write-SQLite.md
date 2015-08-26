@@ -38,10 +38,10 @@
 ```      
 
 ### .INPUTS        
->    \<String\>       
+>    System.String       
          
 ### .OUTPUTS      
->    \<Boolean\>
+>    System.Boolean
 
 ### .NOTES      
 ```      
@@ -67,6 +67,7 @@ PS C:\>Write-SQLite [-Connection] <SQLiteConnection> [-Query] <String> -Whatif
 
 
 Runs the query on database then rollsback the transaction.
+
 WARNING: Whatif only works with "INSERT, UPDATE, and DELETE"!!!!!!
 
 

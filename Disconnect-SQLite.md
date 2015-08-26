@@ -25,14 +25,31 @@
     Default value                False
     Accept pipeline input?       false
     Accept wildcard characters?  false
+    
+
+-WhatIf [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-Confirm [<SwitchParameter>]
+    
+    Required?                    false
+    Position?                    named
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
       
 ```      
 
 ### .INPUTS        
->    \<SQLiteConnection\>       
+>    SQLiteConnection       
          
 ### .OUTPUTS      
->    None.
 
 ### .NOTES      
 ```      

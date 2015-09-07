@@ -3,13 +3,14 @@
         
         
 ### .SYNOPSIS     
->    Imports data to SQLite table       
+>           
         
         
 ### .PARAMETERS      
 ```      
       
 -Connection <SQLiteConnection>
+    
     
     Required?                    true
     Position?                    named
@@ -20,14 +21,16 @@
 
 -InputObject <PSObject[]>
     
-    Required?                    true
-    Position?                    1
+    
+    Required?                    false
+    Position?                    named
     Default value                
     Accept pipeline input?       true (ByValue)
     Accept wildcard characters?  false
     
 
 -Name <String>
+    
     
     Required?                    false
     Position?                    named
@@ -38,6 +41,7 @@
 
 -Update <String>
     
+    
     Required?                    false
     Position?                    named
     Default value                
@@ -45,16 +49,38 @@
     Accept wildcard characters?  false
     
 
--Replace [<SwitchParameter>]
+-Replace <String>
+    
     
     Required?                    false
     Position?                    named
-    Default value                False
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-InformationAction <ActionPreference>
+    
+    
+    Required?                    false
+    Position?                    named
+    Default value                
+    Accept pipeline input?       false
+    Accept wildcard characters?  false
+    
+
+-InformationVariable <String>
+    
+    
+    Required?                    false
+    Position?                    named
+    Default value                
     Accept pipeline input?       false
     Accept wildcard characters?  false
     
 
 -WhatIf [<SwitchParameter>]
+    
     
     Required?                    false
     Position?                    named
@@ -65,6 +91,7 @@
 
 -Confirm [<SwitchParameter>]
     
+    
     Required?                    false
     Position?                    named
     Default value                
@@ -74,46 +101,17 @@
 ```      
 
 ### .INPUTS        
+>           
          
 ### .OUTPUTS      
+>    
 
 ### .NOTES      
 ```      
-Author: Proxx
-    Web:    www.Proxx.nl 
-    Date:    10-06-2015
-```      
-### .EXAMPLES      
-```      
--------------------------- EXAMPLE 1 --------------------------
-
-PS C:\>$Object | Out-SQLiteTable -Connection $Conn -Name TableName
-
-
-Inserts Object to table from Pipeline
-
-
-
-
--------------------------- EXAMPLE 2 --------------------------
-
-PS C:\>Out-SQLiteTable -conn $conn -InputObject $DataTable -Name TableName -Update ColumnName
-
-
-Inserts or ignores records then updates row where -Update <Column> = Row.Value
-
-
-
-
--------------------------- EXAMPLE 3 --------------------------
-
-PS C:\>Out-SQLiteTable -conn $conn -InputObject $DataTable -Name TableName
-
-
-Inserts records or replaces row.
-
+Author: Marco van Gaal
+    Site: www.Proxx.nl
 ```      
          
 ### .RELATED LINKS        
->     http://www.proxx.nl/Wiki/Out-SQLiteTable
+>     Proxx.nl http://www.proxx.nl
          

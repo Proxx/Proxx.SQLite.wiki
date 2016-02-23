@@ -1,77 +1,47 @@
-### .NAME     
+### Name
 >    Complete-SQLiteTransaction
-        
-        
-### .SYNOPSIS     
->           
-        
-        
-### .PARAMETERS      
-```      
-      
--Transaction <SQLiteTransaction>
-    
-    
-    Required?                    true
-    Position?                    0
-    Default value                
-    Accept pipeline input?       false
-    Accept wildcard characters?  false
-    
-
--InformationAction <ActionPreference>
-    
-    
-    Required?                    false
-    Position?                    named
-    Default value                
-    Accept pipeline input?       false
-    Accept wildcard characters?  false
-    
-
--InformationVariable <String>
-    
-    
-    Required?                    false
-    Position?                    named
-    Default value                
-    Accept pipeline input?       false
-    Accept wildcard characters?  false
-    
-
--WhatIf [<SwitchParameter>]
-    
-    
-    Required?                    false
-    Position?                    named
-    Default value                
-    Accept pipeline input?       false
-    Accept wildcard characters?  false
-    
-
--Confirm [<SwitchParameter>]
-    
-    
-    Required?                    false
-    Position?                    named
-    Default value                
-    Accept pipeline input?       false
-    Accept wildcard characters?  false
-      
-```      
-
-### .INPUTS        
->           
-         
-### .OUTPUTS      
+### .SYNOPSIS
 >    
 
-### .NOTES      
-```      
-Author: Marco van Gaal
-    Site: www.Proxx.nl
-```      
-         
-### .RELATED LINKS        
->     Proxx.nl http://www.proxx.nl
-         
+### .PARAMETERS
+```
+
+    -Transaction <SQLiteTransaction>
+        Specifies an Transaction object.
+
+        Required?                    true
+        Position?                    0
+        Default value
+        Accept pipeline input?       true (ByValue)
+        Accept wildcard characters?  false
+
+    <CommonParameters>
+        This cmdlet supports the common parameters: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable, and OutVariable. For more information, see
+        about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
+
+
+```
+### .INPUTS
+
+System.Data.SQLite.SQLiteTransaction
+
+    Specifies an Transaction object.
+
+
+### .NOTES
+```
+
+Proxx.SQLite
+
+    Author: Marco van G. (Proxx) Website: www.Proxx.nl
+
+
+```
+### .RELATED LINKS
+>    
+>    Proxx.nl
+>    
+
+

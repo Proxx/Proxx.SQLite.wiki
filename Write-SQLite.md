@@ -1,11 +1,12 @@
 ### Name
->    Write-SQLite
+>###    Write-SQLite
+
 ### .SYNOPSIS
 >    
 
+
 ### .PARAMETERS
 ```
-
     -Connection <SQLiteConnection>
         Specifies the Connection object.
 
@@ -69,13 +70,11 @@
 
 ```
 ### .INPUTS
-
 System.String[]
 
 
 ### .NOTES
 ```
-
 Proxx.SQLite
 
     Author: Marco van G. (Proxx) Website: www.Proxx.nl
@@ -83,7 +82,6 @@ Proxx.SQLite
 
 ```
 ### .RELATED LINKS
->    
 >    Proxx.nl
 >    
 

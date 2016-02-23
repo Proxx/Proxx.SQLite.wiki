@@ -1,11 +1,12 @@
 ### Name
->    Connect-SQLite
+>###    Connect-SQLite
+
 ### .SYNOPSIS
 >    
 
+
 ### .PARAMETERS
 ```
-
     -Path <string>
         Specifies the Connection object.
 
@@ -43,10 +44,8 @@
 ```
 ### .INPUTS
 
-
 ### .NOTES
 ```
-
 Proxx.SQLite
 
     Author: Marco van G. (Proxx) Website: www.Proxx.nl
@@ -54,7 +53,6 @@ Proxx.SQLite
 
 ```
 ### .RELATED LINKS
->    
 >    Proxx.nl
 >    
 

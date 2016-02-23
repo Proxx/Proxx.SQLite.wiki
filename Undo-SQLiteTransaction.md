@@ -1,11 +1,12 @@
 ### Name
->    Undo-SQLiteTransaction
+>###    Undo-SQLiteTransaction
+
 ### .SYNOPSIS
 >    
 
+
 ### .PARAMETERS
 ```
-
     -Transaction <SQLiteTransaction>
         Specifies an Transaction object.
 
@@ -24,7 +25,6 @@
 
 ```
 ### .INPUTS
-
 System.Data.SQLite.SQLiteTransaction
 
     Specifies an Transaction object.
@@ -32,7 +32,6 @@ System.Data.SQLite.SQLiteTransaction
 
 ### .NOTES
 ```
-
 Proxx.SQLite
 
     Author: Marco van G. (Proxx) Website: www.Proxx.nl
@@ -40,7 +39,6 @@ Proxx.SQLite
 
 ```
 ### .RELATED LINKS
->    
 >    Proxx.nl
 >    
 

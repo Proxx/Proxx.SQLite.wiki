@@ -1,11 +1,12 @@
 ### Name
->    Get-SQLite
+>###    Get-SQLite
+
 ### .SYNOPSIS
 >    
 
+
 ### .PARAMETERS
 ```
-
     -Connection <SQLiteConnection>
         Specifies the Connection object.
 
@@ -62,7 +63,6 @@
 
 ```
 ### .INPUTS
-
 System.String
 
     Specify the query in string format.
@@ -70,7 +70,6 @@ System.String
 
 ### .NOTES
 ```
-
 Proxx.SQLite
 
     Author: Marco van G. (Proxx) Website: www.Proxx.nl
@@ -78,7 +77,6 @@ Proxx.SQLite
 
 ```
 ### .RELATED LINKS
->    
 >    Proxx.nl
 >    
 

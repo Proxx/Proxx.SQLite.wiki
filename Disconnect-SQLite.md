@@ -1,11 +1,12 @@
 ### Name
->    Disconnect-SQLite
+>###    Disconnect-SQLite
+
 ### .SYNOPSIS
 >    
 
+
 ### .PARAMETERS
 ```
-
     -Connection <SQLiteConnection>
         Specifies the Connection object.
 
@@ -44,7 +45,6 @@
 
 ```
 ### .INPUTS
-
 System.Data.SQLite.SQLiteConnection
 
     Specifies the Connection object.
@@ -52,7 +52,6 @@ System.Data.SQLite.SQLiteConnection
 
 ### .NOTES
 ```
-
 Proxx.SQLite
 
     Author: Marco van G. (Proxx) Website: www.Proxx.nl
@@ -60,7 +59,6 @@ Proxx.SQLite
 
 ```
 ### .RELATED LINKS
->    
 >    Proxx.nl
 >    
 

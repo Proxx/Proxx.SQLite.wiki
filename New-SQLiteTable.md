@@ -1,11 +1,12 @@
 ### Name
->    New-SQLiteTable
+>###    New-SQLiteTable
+
 ### .SYNOPSIS
 >    
 
+
 ### .PARAMETERS
 ```
-
     -Connection <SQLiteConnection>
         Specifies the Connection object.
 
@@ -107,13 +108,11 @@
 
 ```
 ### .INPUTS
-
 System.Management.Automation.PSObject[]
 
 
 ### .NOTES
 ```
-
 Proxx.SQLite
 
     Author: Marco van G. (Proxx) Website: www.Proxx.nl
@@ -121,6 +120,5 @@ Proxx.SQLite
 
 ```
 ### .RELATED LINKS
->    
 
 
